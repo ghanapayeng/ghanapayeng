@@ -9,6 +9,7 @@
 
 ## 💫 About Me
 
+- 🛠️ [PymGrid · 20-day build log](https://github.com/ghanapayeng/ghanapayeng/blob/main/PymGrid.md) — building a distributed image processing prototype on one laptop.
 - 🔭 Currently building **[URL Shortener](#)** — a production-ready link-shortening service with click analytics, QR codes, and rate limiting (Flask, PostgreSQL, Redis)
 - 👯 Looking to collaborate on **full-stack projects**
 - 🤝 Looking for help with a **RAG-based Academic Assistant**
