@@ -1,61 +1,60 @@
-<h1 align="center">Hi, I'm Ghana Kanta 👋</h1>
-<p align="center">Final-year B.Tech CSE student @ Dibrugarh University Institute of Engineering and Technology</p>
+<h1 align="center">Hi, I'm Ghana Kanta Payeng 👋</h1><p align="center">
+  <strong>Final-year B.Tech student in Computer Science and Engineering</strong><br>
+  Dibrugarh University Institute of Engineering and Technology · Assam, India
+</p><p align="center">
+  <a href="https://ghanapayeng.vercel.app/"><img alt="3D Portfolio" src="https://img.shields.io/badge/3D_Portfolio-635BCE?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ghana-payeng"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://leetcode.com/u/ghanapayeng/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-20232A?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116"></a>
+  <a href="https://www.instagram.com/ghana.payeng/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-B72D66?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+  <a href="mailto:ghanakanta076@gmail.com"><img alt="Email Ghana" src="https://img.shields.io/badge/Email-176A61?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>I build full-stack apps and distributed systems. Lately I've been working on keeping shared documents in sync and helping background jobs recover from failures.
+🛠️ Ongoing projects
+PymGrid · 20-day build log
+Can three workers on one laptop resize 100 images if one worker stops halfway through?
 
+I've designed the first test for a Go prototype that splits the images among three local workers. The test passes only if the remaining workers finish the batch with exactly one correctly sized image per input.
+RAG-based Academic Assistant · Planning
+I want to build a study assistant that answers questions from course notes and cites the passages it used. I'm looking for collaborators to test whether those passages support each answer.
+🚀 Completed projects
+Apps you can try
+Project	What you can do	Built with
+PymSpace · Code	Share a workspace by link, edit notes and slides together, and run code in the same browser tab.	React · WebRTC · MQTT
+Sniply · Code	Create a custom short link or QR code, set an expiry date and see which sites send clicks.	Flask · PostgreSQL · Redis
+BloodBridge · Code	Search for nearby donors by blood group, manage requests and track hospital inventory.	Java · Spring Boot · MySQL
+Interactive portfolio	Explore my 3D desk. Open the terminal and type projects to browse my work.	JavaScript · Three.js · Vite
+Systems, research and internships
+Project	How it works	Built with
+Distributed Job Queue & Scheduler	Workers retry failed jobs with increasing delays. Jobs that exhaust their retries go to a dead-letter queue for review.	NestJS · MongoDB · Redis · Docker
+Underwater Trash Detection	At IIT Guwahati, I built an app that highlights debris in uploaded videos and live webcam feeds.	YOLO · OpenCV · Streamlit
+Campus Network	At AMTRON, I simulated a network with six VLANs to separate traffic across labs, classrooms and the hostel.	Cisco Packet Tracer · VLANs · ACLs
+AYUSH AI	This hackathon project reads scanned documents, estimates their authenticity and saves the review history.	Flask · Tesseract OCR · scikit-learn · Gemini
+<details>
+<summary><strong>Earlier projects, experiments and coursework</strong></summary>- AI chatbot — Used NLTK and TensorFlow to classify messages by intent and select a response.
+- Automated Vulnerability Detection & Program Repair — Explored how machine learning can flag potential bugs and suggest fixes.
+- Attendance Management System — Built a faculty dashboard for sharing class absence notices.
+- Socket programming lab — Wrote multithreaded client and server programs in C and C++.
+- Guess the Number — Built a Python terminal game with three difficulty levels.
+LeetCode solutions · Data structures in C · C exercises · Matrix multiplication · C++ OOP
+</details>💻 Tools I use
+Area	Technologies
+Languages	Python · JavaScript · TypeScript · Java · C · C++ · SQL
+Web & APIs	React · Next.js · Node.js · Express · NestJS · Flask · Django · FastAPI · Spring Boot
+Databases & caching	PostgreSQL · MySQL · MongoDB · SQLite · Redis · Supabase
+Data & ML	NumPy · pandas · scikit-learn · PyTorch · TensorFlow · OpenCV · YOLO
+Infrastructure	Docker · AWS EC2 · Vercel · Firebase · Linux · Git · GitHub Actions
+I'm learning Go and gRPC through PymGrid and exploring LangChain, FAISS and Pinecone for retrieval. I also practice data structures and algorithms on LeetCode.
+📊 GitHub & LeetCode
 <p align="center">
-  <a href="https://linkedin.com/in/ghana-payeng"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/ghana.payeng"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
-  <a href="mailto:ghanakanta076@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/ghanapayeng?tab=repositories"><img height="165" alt="Ghana's GitHub activity" src="https://github-readme-stats.shion.dev/api?username=ghanapayeng&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true"></a>
+  <a href="https://github.com/ghanapayeng?tab=repositories"><img height="165" alt="Languages in Ghana's repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ghanapayeng&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact"></a>
+</p><details>
+<summary><strong>Contribution streak and LeetCode contests</strong></summary><p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=ghanapayeng&amp;theme=tokyonight&amp;hide_border=false">
+  <br>
+  <a href="https://leetcode.com/u/ghanapayeng/"><img alt="LeetCode problems solved and contest history" src="https://leetcard.jacoblin.cool/ghanapayeng?theme=dark&amp;font=Karma&amp;ext=contest"></a>
+</p></details><p align="center">
+  Open to full-stack collaborations and software engineering roles for 2027.<br>
+  <a href="mailto:ghanakanta076@gmail.com">ghanakanta076@gmail.com</a> · <a href="https://www.linkedin.com/in/ghana-payeng">LinkedIn</a>
+</p><p align="center">
+  <img alt="GitHub profile views" src="https://komarev.com/ghpvc/?username=ghanapayeng&amp;label=Profile%20views&amp;color=635BCE&amp;style=flat-square">
 </p>
-
-## 💫 About Me
-
-- 🛠️ [PymGrid · 20-day build log](https://github.com/ghanapayeng/ghanapayeng/blob/main/PymGrid.md) — building a distributed image processing prototype on one laptop.
-- 🔭 Currently building **[URL Shortener](#)** — a production-ready link-shortening service with click analytics, QR codes, and rate limiting (Flask, PostgreSQL, Redis)
-- 👯 Looking to collaborate on **full-stack projects**
-- 🤝 Looking for help with a **RAG-based Academic Assistant**
-- 🌱 Currently learning: Data Structures & Algorithms, Next.js, TypeScript, Node.js, System Design, LangChain, Vector Databases (FAISS/Pinecone), Docker
-- 💬 Ask me about: Python, C++, JavaScript, React, Next.js, Node.js, DSA, SQL, REST APIs, Git & GitHub
-- ⚡ Fun fact: I enjoy solving DSA problems on LeetCode and building projects that solve real-world problems
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **URL Shortener** | Production-ready link shortener with click analytics, QR code generation, and rate limiting | Flask · PostgreSQL · Redis |
-| **AYUSH AI** | Verifies the authenticity of AYUSH-sector documents using OCR and ML, built at a hackathon | Flask · Tesseract OCR · TF-IDF/Logistic Regression · Gemini API |
-| **Underwater Trash Detection** | Computer vision system for detecting underwater trash, built during an internship at IIT Guwahati | YOLO · OpenCV |
-
-## 💻 Tech Stack
-
-**Languages:** ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-
-**Web:** ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-
-**Data & ML:** ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white)
-
-**Databases:** ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Cloud & Tools:** ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=ghanapayeng&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ghanapayeng&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ghanapayeng&theme=tokyonight&hide_border=false" />
-</p>
-
-## 💻 LeetCode Stats
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/ghanapayeng?theme=dark&font=Karma&ext=contest" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sushitrxshh&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
-
